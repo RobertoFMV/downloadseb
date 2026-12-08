@@ -1,5 +1,7 @@
 # Download do NTIE-SEB
 
-[![Ver APKs para Android](https://img.shields.io/badge/Ver_downloads-Android-1A7F37?style=for-the-badge&logo=android&logoColor=white)](https://github.com/RobertoFMV/downloadseb/releases)
+[![Baixar APK para Android 0.3.7](https://img.shields.io/badge/Baixar_APK-Android_0.3.7-B64C13?style=for-the-badge&logo=android&logoColor=white)](https://github.com/RobertoFMV/downloadseb/releases/download/v0.3.7/NTIE-SEB-0.3.7-Android.apk)
 
-Pacote Android para os tablets da faculdade. A primeira versão pública está em preparação.
+Instale esta versão de teste nos tablets Android da faculdade. Use-a em questionários do Moodle com **Exigir aplicativo NTIE-SEB** desativado.
+
+Publicado por Roberto FMV.
